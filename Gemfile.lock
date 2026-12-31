@@ -114,7 +114,7 @@ GEM
     bigdecimal (3.3.1)
     bindata (2.5.1)
     bindex (0.8.1)
-    bootsnap (1.27.1)
+    bootsnap (1.27.2)
       msgpack (~> 1.5)
     brakeman (8.1.1)
       racc
@@ -232,7 +232,7 @@ GEM
     jquery-ui-rails (8.0.1)
       railties (>= 3.2.16)
     json (3.3.2)
-    jwt (3.6.0)
+    jwt (3.6.1)
       base64
     kamal (2.13.0)
       activesupport (>= 7.0)
@@ -401,7 +401,7 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.14.1)
+    regexp_parser (2.14.2)
     reline (0.8.0)
       io-console (~> 0.9)
     responders (3.2.1)
