@@ -57,7 +57,7 @@ module WebauthnConcern
   end
 
   def prompt_for_webauthn(user)
-    set_attempt_session(user)
+    register_attempt_in_session(user)
     set_user_language
     render :webauthn, status: :see_other
   end
